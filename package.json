@@ -1,0 +1,25 @@
+{
+  "name": "huahuo-renjian",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "tsc --noEmit",
+    "test": "node tools/tests.mjs",
+    "lint": "biome lint src tests tools package.json tsconfig.json biome.json",
+    "format": "biome format --write tools package.json tsconfig.json biome.json",
+    "format:check": "biome format tools package.json tsconfig.json biome.json",
+    "verify": "npm run lint && npm run format:check && npm run check && npm test && node tools/build.mjs .work/qa/ci/test.html"
+  },
+  "dependencies": {
+    "lucide": "0.562.0",
+    "three": "0.182.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.3.8",
+    "@types/three": "0.182.0",
+    "esbuild": "0.27.2",
+    "typescript": "5.9.3"
+  }
+}

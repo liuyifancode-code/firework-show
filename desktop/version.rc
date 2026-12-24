@@ -1,0 +1,26 @@
+
+1 VERSIONINFO
+ FILEVERSION 2,4,0,0
+ PRODUCTVERSION 2,4,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "080404B0"
+  BEGIN
+   VALUE "FileDescription", "花火人间 · 烟花模拟器\0"
+   VALUE "FileVersion", "2.4.0\0"
+   VALUE "ProductName", "花火人间\0"
+   VALUE "ProductVersion", "2.4.0\0"
+   VALUE "InternalName", "Huahuo\0"
+   VALUE "OriginalFilename", "花火人间.exe\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x804, 1200
+ END
+END
+
